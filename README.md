@@ -44,30 +44,11 @@ Experience the application live:
 
 ---
 
-## 🖼️ Screenshots / UI Preview
-
-### Home Page
-![Home Page](client/src/assets/home_page.JPG)
-
-### Login Page
-![Login Page](client/src/assets/login_page.JPG)
-
-### Sign-Up Page
-![Sign-Up Page](client/src/assets/sign-up_page.JPG)
-
-### Chat Interface
-![Chat Interface](client/src/assets/chats.JPG)
-
-### Profile Edit Page
-![Profile Edit Page](client/src/assets/profile-edit_page.JPG)
-
----
-
 ## 📜 License
 
 MIT License
 
-Copyright (c) 2025 Antony Judu
+Copyright (c) 2025 
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
